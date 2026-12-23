@@ -12,7 +12,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/courses")
-@CrossOrigin(origins = "http://localhost:8080", allowCredentials = "true")
+
 public class CourseController {
     private final CourseRepository courses;
     private final StudentRepository students;

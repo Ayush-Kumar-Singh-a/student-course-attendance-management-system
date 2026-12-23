@@ -13,7 +13,7 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/api/attendance")
-@CrossOrigin(origins = "http://localhost:8080", allowCredentials = "true")
+
 public class AttendanceController {
     private final AttendanceService service;
     private final AttendanceRepository attendance;
