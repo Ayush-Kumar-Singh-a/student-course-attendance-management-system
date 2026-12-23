@@ -1,18 +1,13 @@
-# Maven
+# Java / Maven
 target/
-!.mvn/wrapper/maven-wrapper.jar
+*.class
 
-# IntelliJ IDEA
+# IDE files
 .idea/
-*.iml
+.vscode/
 
-# OS files
+# macOS
 .DS_Store
 
 # Logs
 *.log
-
-# Environment / secrets
-.env
-.env.*
-.Rhistory

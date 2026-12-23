@@ -12,7 +12,6 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/api/auth")
-@CrossOrigin(origins = "http://localhost:8080", allowCredentials = "true")
 public class AuthController {
     private final UserRepository users;
 
